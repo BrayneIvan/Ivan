@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anime Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>🔥 Anime Hub</h1>
+<p>Click anime → Click character</p>
+</header>
+
+<div class="grid">
+
+<div class="card" onclick="showAnime('jjk')">
+<img src="JJK.jpg">
+<h2>Jujutsu Kaisen</h2>
+</div>
+
+<div class="card" onclick="showAnime('aot')">
+<img src="AOT.jpg">
+<h2>Attack on Titan</h2>
+</div>
+
+<div class="card" onclick="showAnime('mha')">
+<img src="MHA.jpg">
+<h2>My Hero Academia</h2>
+</div>
+
+<div class="card" onclick="showAnime('sao')">
+<img src="SAO.jpg">
+<h2>Sword Art Online</h2>
+</div>
+
+<div class="card" onclick="showAnime('sds')">
+<img src="SDS.jpg">
+<h2>Seven Deadly Sins</h2>
+</div>
+
+</div>
+
+<div class="details" id="details">
+<h2>Select an anime 👆</h2>
+</div>
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+<div class="popup-content" id="popupContent"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
